@@ -1,0 +1,2 @@
+# LibraryManagementSystem
+The Library Management System is a Java-based command-line application that helps manage library books efficiently. It allows users to add, remove, search, and display books. The system uses basic data structures to store book information and includes input validation and error handling to ensure smooth operation. This project demonstrates core Java concepts such as classes, objects, collections, loops, and user interaction through a menu-driven interface.
